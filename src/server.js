@@ -7,7 +7,7 @@ app.get("/",(req,res)=>{
     res.json({
         app:"App-exemplo-kubernetes",
         ambiente:"dev",
-        mensagem:"Rodando no Kubernetes"
+        mensagem:"Rodando no Kubernetes!!"
     })
 })
 
